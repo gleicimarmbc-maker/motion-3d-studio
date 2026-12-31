@@ -1,0 +1,41 @@
+# Motion 3D Studio
+
+Skill de criação de animações 3D originais, motion design cinematográfico, visualizações arquitetônicas e efeitos sonoros sincronizados com os movimentos dos objetos.
+
+**Download gratuito:** [Motion_3D_Studio_Skill_v1.0.zip](Motion_3D_Studio_Skill_v1.0.zip?raw=true)
+
+## O que ela faz
+
+- Organiza o briefing, storyboard, câmera, movimentos e continuidade de cenas.
+- Orienta construção e animação 3D com Blender, quando disponível.
+- Planeja efeitos sonoros por ação e gera foley sintético original com Python, NumPy e SciPy.
+- Ajuda a conferir resolução, duração, quadros, áudio e decodificação com FFmpeg/FFprobe.
+
+A skill é um pacote de instruções e scripts, não um editor 3D, modelo de geração ou aplicativo de vídeo. Ela não fornece acesso automático a ferramentas externas e não garante que qualquer conta tenha recursos de vídeo ou execução de código. Use apenas materiais próprios, licenciados ou fornecidos pelo usuário.
+
+## Instalação no Codex
+
+1. Baixe o ZIP e extraia a pasta **motion-3d-studio**.
+2. Em um projeto Codex que suporte skills, copie a pasta inteira para `.agents/skills/motion-3d-studio/` no projeto. Para instalar no escopo do usuário, o diretório documentado é `~/.agents/skills/`.
+3. Abra uma nova sessão no projeto e invoque a skill pelo nome, por exemplo:
+
+   > Use $motion-3d-studio para planejar uma animação 3D vertical de 30 segundos mostrando uma maquete arquitetônica sendo montada, com câmera fluida e efeitos sonoros sincronizados.
+
+Consulte a [documentação oficial de skills](https://developers.openai.com/plugins/concepts/skills). A instalação e a invocação podem variar conforme a versão do Codex/ChatGPT Work e os recursos habilitados. Se a sua interface não oferecer skills, você pode ler o `SKILL.md` e usar o conteúdo como briefing em um ambiente compatível.
+
+## Recursos incluídos no ZIP
+
+| Arquivo | Finalidade |
+|---|---|
+| `SKILL.md` | Workflow principal |
+| `blender-motion.md` | Referência de animação, luz e câmera |
+| `foley.md` | Workflow de efeitos sonoros |
+| `example-cues.json` | Exemplo genérico de folha de eventos |
+| `render_foley.py` | Geração local de FX originais |
+| `check_video.py` | Verificação de vídeo |
+
+Para executar os scripts, use Python 3; a geração local de foley requer NumPy e SciPy e a verificação de vídeo requer FFmpeg/FFprobe no PATH. Consulte as referências e os comandos `--help` antes de executar. Para animação 3D real, é necessário um ambiente de renderização apropriado. O pacote não exige contratar ferramentas pagas, mas o uso opcional de serviços externos pode ter seus próprios custos e limites.
+
+## Versão
+
+1.0 — pacote de instruções e ferramentas genéricas de motion 3D, sem dados de projetos privados, vídeos, credenciais ou arquivos específicos de clientes.
