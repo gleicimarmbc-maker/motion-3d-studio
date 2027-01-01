@@ -3,7 +3,7 @@ name: spirit3d
 description: Use when the user asks for Spirit3D or photorealistic architectural construction timelapse with realistic workers, equipment, a continuous neighborhood and the Spirit3D local asset library.
 ---
 
-# Motion 3D Studio
+# Spirit3D — Atualização 1.3.1
 
 Produza vídeos que expliquem uma ideia pelo movimento real dos objetos. Uma sequência de fotos com zoom não é animação 3D. O acabamento é avaliado pelo resultado visual e sonoro, não pela contagem de arquivos.
 
