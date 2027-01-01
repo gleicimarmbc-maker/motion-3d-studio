@@ -1,4 +1,4 @@
-# Motion 3D Studio — Biblioteca ArchViz / obra viva
+# Spirit3D — Biblioteca ArchViz / obra viva
 
 A coleção local em `assets/` é um ponto de partida reutilizável para trabalhos 3D. Os arquivos foram baixados de fontes que oferecem CC0 para redistribuição; veja o registro de origem, hash, formato e tamanho em `assets/catalogo.json`. Não implica que todo modelo seja fotorrealista, animado ou pronto para close. Modelos estáticos têm de permanecer estáticos até que sua malha seja separada/rigada, com juntas e movimentos validados.
 

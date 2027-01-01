@@ -1,8 +1,10 @@
-# Motion 3D Studio
+# Spirit3D
+
+Anteriormente Motion 3D Studio. O identificador de instalação e o endereço atual do repositório permanecem compatíveis com os projetos anteriores.
 
 Skill de criação de animações 3D originais, motion design cinematográfico, visualizações arquitetônicas e efeitos sonoros sincronizados com os movimentos dos objetos.
 
-**Download gratuito (v1.3):** [Motion_3D_Studio_Skill_v1.3.zip](Motion_3D_Studio_Skill_v1.3.zip?raw=true) · [Biblioteca de ativos](ASSET_LIBRARY.md) · [v1.2](Motion_3D_Studio_Skill_v1.2.zip?raw=true)
+**Download gratuito (v1.3):** [Spirit3D_Skill_v1.3.zip](Spirit3D_Skill_v1.3.zip?raw=true) · [Biblioteca de ativos](ASSET_LIBRARY.md) · [v1.2](Motion_3D_Studio_Skill_v1.2.zip?raw=true)
 
 [Versão anterior v1.1](Motion_3D_Studio_Skill_v1.1.zip?raw=true) · [v1.0](Motion_3D_Studio_Skill_v1.0.zip?raw=true) · [Padrão ArchViz](ARCHVIZ_STANDARD.md) · [Construction Live](CONSTRUCTION_LIVE.md)
 
