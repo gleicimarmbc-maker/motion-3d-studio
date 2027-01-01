@@ -88,4 +88,34 @@ length=.19; width=.14;height=.19;wall=.009
 for x in (0,width-wall):box('Casca lateral',(x+wall/2,length/2,height/2),(wall,length,height),clay,.001)
 for z in (0,height-wall,height/2-wall/2):box('Travessa ceramica',(width/2,length/2,z+wall/2),(width,length,wall),clay,.001)
 for i in (1,2,3):box('Alma ceramica',(width*i/4,length/2,height/2),(wall,length,height),clay,.001)
+group('Forma de pilar - paineis desmontaveis (visual)',24)
+# Geometria de cena, não especificação de dimensionamento ou escoramento.
+for side in (-1,1):
+ box('Painel lateral removivel',(side*.15,0,1.2),(.035,.32,2.4),wood,.002)
+ box('Painel frontal removivel',(0,side*.17,1.2),(.33,.035,2.4),wood,.002)
+ for z in (.35,1.1,1.85):
+  box('Travessa visual lateral',(side*.19,0,z),(.045,.41,.065),wood,.002)
+  box('Travessa visual frontal',(0,side*.21,z),(.42,.045,.065),wood,.002)
+ for y in (-.12,.12):
+  bar('Escora de cena',(side*.18,y,1.35),(side*.8,y,0),.025,steel)
+group('Forma de viga - calha desmontavel (visual)',27)
+box('Painel inferior',(1,0,.10),(2,.32,.035),wood,.002)
+for side in (-1,1):
+ box('Painel lateral removivel',(1,side*.17,.29),(2,.035,.40),wood,.002)
+ for x in (.2,.8,1.4,1.8):
+  box('Travessa visual',(x,side*.20,.30),(.065,.045,.43),wood,.002)
+for x in (.25,1,1.75):
+ bar('Escora vertical de cena',(x,0,-1.3),(x,0,.08),.025,steel)
+group('Forma de fundacao - caixa aberta (visual)',30)
+for side in (-1,1):
+ box('Painel longitudinal',(0,side*.39,.20),(1.25,.035,.40),wood,.002)
+ box('Painel transversal',(side*.63,0,.20),(.035,.8,.40),wood,.002)
+ for x in (-.45,0,.45):
+  box('Estaca visual',(x,side*.43,.19),(.055,.055,.50),wood,.002)
+group('Forma de baldrame - canal de madeira (visual)',33)
+for side in (-1,1):
+ box('Painel longitudinal removivel',(1,side*.16,.16),(2,.035,.32),wood,.002)
+ for x in (.12,.68,1.25,1.88):
+  box('Estaca visual',(x,side*.20,.16),(.055,.055,.44),wood,.002)
+for x in (0,2):box('Painel de topo',(x,0,.16),(.035,.36,.32),wood,.002)
 bpy.ops.wm.save_as_mainfile(filepath=str(ROOT/'presets'/'construction_components.blend'))
