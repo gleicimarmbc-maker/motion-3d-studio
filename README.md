@@ -2,7 +2,7 @@
 
 Skill de criação de animações 3D originais, motion design cinematográfico, visualizações arquitetônicas e efeitos sonoros sincronizados com os movimentos dos objetos.
 
-**Download gratuito (v1.2):** [Motion_3D_Studio_Skill_v1.2.zip](Motion_3D_Studio_Skill_v1.2.zip?raw=true)
+**Download gratuito (v1.3):** [Motion_3D_Studio_Skill_v1.3.zip](Motion_3D_Studio_Skill_v1.3.zip?raw=true) · [Biblioteca de ativos](ASSET_LIBRARY.md) · [v1.2](Motion_3D_Studio_Skill_v1.2.zip?raw=true)
 
 [Versão anterior v1.1](Motion_3D_Studio_Skill_v1.1.zip?raw=true) · [v1.0](Motion_3D_Studio_Skill_v1.0.zip?raw=true) · [Padrão ArchViz](ARCHVIZ_STANDARD.md) · [Construction Live](CONSTRUCTION_LIVE.md)
 
@@ -43,6 +43,8 @@ Consulte a [documentação oficial de skills](https://developers.openai.com/plug
 Para executar os scripts, use Python 3; a geração local de foley requer NumPy e SciPy e a verificação de vídeo requer FFmpeg/FFprobe no PATH. Consulte as referências e os comandos `--help` antes de executar. Para animação 3D real, é necessário um ambiente de renderização apropriado. O pacote não exige contratar ferramentas pagas, mas o uso opcional de serviços externos pode ter seus próprios custos e limites.
 
 ## Versão
+
+1.3 — Biblioteca local de modelos CC0 e materiais PBR, peças de obra, materiais físicos de água/vidro/metal, vegetação, cenário de bairro e validação por imagem antes da animação. A biblioteca de ativos reside fora do ZIP da skill.
 
 1.2 — Construction Live: timelapse fotorrealista original, trabalhadores com ações e ferramentas, máquinas articuladas, causa e efeito, teste de interação e controle de qualidade. Mantém todos os recursos da 1.1. Não inclui modelos de pessoas/máquinas nem garante render fotorrealista automaticamente.
 
