@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spirit3D"
+  short_description: "Animação 3D, obras realistas e FX"
+  default_prompt: "Use $spirit3d para criar uma animação 3D original, com história, câmera fluida e efeitos sonoros sincronizados; para obras com operários, use Construction Live."
